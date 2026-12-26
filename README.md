@@ -1,6 +1,6 @@
 # 4 Sumo Robots, 4 Brains
 
-The complete code from the RoboFeat video **"4 Sumo Robots, 4 Brains: Only One Survives"**.
+The complete code from the RoboFeat video **"Program Your Own Sumo Robot | Webots Python Tutorial"**.
 Robots with the same body and different brains push each other out of a ring, in the free simulator Webots, with one Python file. The last brain is yours.
 
 ## What you need
